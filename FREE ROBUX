@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>ROBux Gratis 💚</title>
+  <style>
+    body {
+      background: radial-gradient(circle, #00c853, #009624);
+      font-family: Arial, sans-serif;
+      text-align: center;
+      color: white;
+      padding-top: 80px;
+    }
+    .card {
+      background: #1b5e20;
+      width: 90%;
+      max-width: 400px;
+      margin: auto;
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0 0 20px #000;
+    }
+    input {
+      width: 90%;
+      padding: 12px;
+      margin: 10px 0;
+      border-radius: 8px;
+      border: none;
+      font-size: 16px;
+    }
+    button {
+      background: #00e676;
+      color: black;
+      font-size: 20px;
+      padding: 15px 30px;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      margin-top: 20px;
+    }
+    button:hover {
+      background: #69f0ae;
+    }
+    .small {
+      font-size: 12px;
+      opacity: 0.8;
+      margin-top:
